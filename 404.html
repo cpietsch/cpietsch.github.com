@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+  // Files below /vikus-viewer/ (for example iframe.html) moved with the viewer.
+  if (location.pathname.indexOf("/vikus-viewer/") === 0) {
+    location.replace("https://viewer.vikusviewer.org" + location.pathname.slice("/vikus-viewer".length) + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Page not found. VIKUS Viewer has moved to <a href="https://vikusviewer.org">vikusviewer.org</a>.</p>
+</body>
+</html>
